@@ -31,3 +31,4 @@ if st.button("Translate"):
             st.audio("translated_audio.mp3")
     else:
         st.warning("Please enter text to translate.")
+        
